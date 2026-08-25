@@ -73,4 +73,3 @@ def xi_from_speeds(turbulent_speed, laminar_speed):
     if turbulent_speed <= 0.0 or laminar_speed <= 0.0:
         raise ValueError("speeds must be positive")
     return max(1.0, turbulent_speed / laminar_speed)
-

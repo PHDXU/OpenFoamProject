@@ -65,4 +65,3 @@ python -m unittest tests.test_lu_yang_model -v
 ```
 
 If OpenFOAM 7 is installed, `./Allwmake` provides the compile check and the case under `tutorials/combustion/luYangXiFoam/RAS/moriyoshiHomogeneous` can be run with the standard OpenFOAM tutorial utilities.
-
