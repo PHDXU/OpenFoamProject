@@ -1,0 +1,7 @@
+#!/bin/sh
+
+set -eu
+
+wmake libso src/luYangXiModel
+wmake applications/solvers/combustion/luYangXiFoam
+
